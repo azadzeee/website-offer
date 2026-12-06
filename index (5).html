@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<meta content='Professional website development in India. Website only ₹999. No advance payment.' name='description'/>
+<meta content='Website Developer India, Website Design India, Website ₹999, Website Wale India' name='keywords'/>
+<title>WEBSITE WALE | India &#8377;999</title>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap' rel='stylesheet'/>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',Arial,sans-serif;background:#f7f9fd;color:#15213a;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{width:100%;display:block}
+button,input,select,textarea{font:inherit}
+.container{width:min(1180px,92%);margin:auto}
+.topbar{background:#061a3a;color:#fff}
+.topbar-grid{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0}
+.top-city{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:8px 12px;border-radius:9px;display:flex;justify-content:space-between;gap:10px;font-size:12px}
+.top-city strong{color:#ffd028}
+.top-offers{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px}
+.top-offer-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 14px;border:2px solid #ffd029;border-radius:999px;background:linear-gradient(135deg,#ffb300,#ff5a2b);color:#061a3a;font-size:12px;font-weight:900;letter-spacing:.2px;text-transform:uppercase;box-shadow:0 0 0 0 rgba(255,208,41,.75);animation:offerBlink .95s infinite alternate}
+.top-offer-btn.work{border-color:#72ffae;background:linear-gradient(135deg,#1dcf68,#0b8d91);color:#fff;box-shadow:0 0 0 0 rgba(114,255,174,.75);animation-delay:.35s}
+.top-offer-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+@keyframes offerBlink{from{opacity:.72;transform:scale(.96);box-shadow:0 0 0 0 currentColor}to{opacity:1;transform:scale(1.05);box-shadow:0 0 18px 5px currentColor}}
+header{position:sticky;top:0;z-index:999;background:rgba(255,255,255,.98);box-shadow:0 6px 22px rgba(5,24,55,.09)}
+.navbar{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px;color:#061a3a}
+.brand-logo{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#0d5ae5;color:#fff;font-size:23px;box-shadow:0 7px 20px rgba(13,90,229,.25)}
+.brand span{color:#0d5ae5}
+nav{display:flex;gap:20px;align-items:center}
+nav a{font-size:13px;font-weight:800;color:#1f2c43}
+nav a:hover{color:#0d5ae5}
+.nav-cta{padding:11px 16px;border-radius:10px;color:#fff!important;background:#0d5ae5}
+.menu-btn{display:none;width:42px;height:42px;border:0;border-radius:10px;background:#061a3a;color:#fff;font-size:22px}
+.hero-slider{position:relative;overflow:hidden;height:650px;background:#061a3a}
+.slide{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity .55s ease,transform .65s ease;background-size:cover;background-position:center}
+.slide.active{opacity:1;transform:scale(1)}
+.slide:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,14,34,.94),rgba(3,14,34,.62),rgba(3,14,34,.28))}
+.slide-content{position:relative;z-index:2;height:100%;display:flex;align-items:center}
+.hero-copy{width:min(730px,100%);color:#fff}
+.hero-label{display:inline-flex;padding:8px 13px;border-radius:999px;background:#ffd029;color:#061a3a;font-size:12px;font-weight:900;text-transform:uppercase;margin-bottom:18px}
+.hero-copy h1{font-size:clamp(43px,6vw,75px);line-height:.98;letter-spacing:-3px;margin-bottom:18px}
+.hero-copy h1 span{color:#ffd029}
+.hero-copy p{font-size:18px;color:#e2eaff;max-width:680px;margin-bottom:22px}
+.hero-buttons,.dual-wa{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:13px 17px;font-weight:900;cursor:pointer}
+.btn-india{color:#fff;background:#0d5ae5}
+.btn-kuwait{color:#fff;background:#11a351}
+.btn-yellow{background:#ffd029;color:#061a3a}
+.slider-dots{position:absolute;left:50%;bottom:23px;transform:translateX(-50%);display:flex;gap:7px;z-index:4}
+.dot{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.4)}
+.dot.active{background:#ffd029}
+section{padding:72px 0}
+.section-title{text-align:center;max-width:830px;margin:0 auto 35px}
+.section-title span{font-size:12px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:#0d5ae5}
+.section-title h2{font-size:clamp(30px,4vw,47px);line-height:1.1;color:#061a3a;margin:8px 0 12px}
+.section-title p{color:#68758d}
+.center-wa{justify-content:center;margin-top:27px}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price-card{background:#fff;border:1px solid #dfe6f2;border-radius:22px;padding:26px;text-align:center;box-shadow:0 10px 30px rgba(7,31,68,.07)}
+.country-flag{font-size:34px}
+.price-card h3{margin-top:8px;color:#061a3a}
+.price-value{font-size:52px;line-height:1;color:#0d5ae5;font-weight:900;margin:15px 0 10px}
+.price-card.kuwait .price-value{color:#079b50}
+.price-card.dubai .price-value{color:#7e39c8}
+.price-card.kuwait,.price-card.dubai,.btn-kuwait{display:none!important}
+.no-advance{margin-top:14px;padding:11px;border-radius:9px;background:#fff2f2;color:#d42027;font-weight:900}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.feature-card{background:#fff;border-radius:18px;padding:22px;border:1px solid #dfe6f2}
+.feature-icon{width:50px;height:50px;display:grid;place-items:center;border-radius:14px;background:#eaf1ff;font-size:25px;margin-bottom:13px}
+.feature-card h3{color:#061a3a;font-size:17px;margin-bottom:7px}
+.feature-card p{color:#66738a;font-size:14px}
+.businesses{background:#061a3a}
+.businesses .section-title h2{color:#fff}
+.businesses .section-title p{color:#b9c7dd}
+.business-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:11px}
+.biz{background:#10274d;border:1px solid #294776;color:#fff;padding:16px 10px;min-height:80px;border-radius:13px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:800}
+.form-box{margin-top:32px;background:#fff;border-radius:22px;padding:25px}
+.form-box h3{color:#061a3a;font-size:25px}
+.form-box p{color:#6a778d;margin-bottom:18px}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{color:#24314a;font-size:13px;font-weight:800}
+.field input,.field select,.field textarea{border:1px solid #d9e1ee;border-radius:10px;padding:13px;outline:none;background:#fff}
+.field textarea{min-height:110px}
+#otherWrap{display:none}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.service-card{overflow:hidden;background:#fff;border:1px solid #dfe6f2;border-radius:20px}
+.service-card img{height:220px;object-fit:cover}
+.service-body{padding:22px}
+.service-body h3{color:#061a3a;font-size:22px;margin-bottom:8px}
+.service-body p{color:#647189;margin-bottom:14px}
+.service-list{list-style:none;display:grid;gap:8px;margin-bottom:17px}
+.service-list li{font-size:14px;padding:9px 12px;border-radius:9px;border:1px solid #e3e9f3;background:#f7f9fc}
+.maps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.map-box{background:#fff;border-radius:18px;border:1px solid #dfe6f2;overflow:hidden}
+.map-box h3{padding:16px 18px;color:#061a3a}
+.map-box iframe{width:100%;height:300px;border:0}
+.social{background:#eef4ff}
+.social-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.social-link{background:#fff;border:1px solid #dce4f1;border-radius:10px;padding:12px 15px;font-weight:800}
+.developer{background:#fff}
+.developer-box{border-radius:24px;padding:32px;background:linear-gradient(135deg,#061a3a,#0d5ae5);color:#fff;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}
+.developer-box h2{font-size:34px}
+.developer-box p{color:#d7e4ff}
+footer{text-align:center;padding:25px 0;background:#041126;color:#b7c2d5;font-size:13px}
+.floating-buttons{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px;z-index:1000}
+.floating-wa{min-width:58px;min-height:58px;padding:0 14px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:900;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+.floating-wa.india{background:#0d5ae5}
+.floating-wa.kuwait{background:#13a052}
+@media(max-width:960px){
+.topbar-grid{flex-direction:column;align-items:stretch}
+.top-city,.top-offers{justify-content:center}
+nav{display:none;position:absolute;left:4%;right:4%;top:70px;background:#fff;border-radius:14px;box-shadow:0 12px 35px rgba(0,0,0,.14);padding:17px;flex-direction:column;align-items:stretch}
+nav.open{display:flex}
+.menu-btn{display:block}
+.feature-grid{grid-template-columns:repeat(2,1fr)}
+.business-grid{grid-template-columns:repeat(3,1fr)}
+.maps-grid{grid-template-columns:1fr}
+.developer-box{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+.hero-slider{height:620px}
+.hero-copy h1{letter-spacing:-1px}
+.price-grid,.services-grid,.form-grid{grid-template-columns:1fr}
+.feature-grid{grid-template-columns:1fr}
+.business-grid{grid-template-columns:repeat(2,1fr)}
+.price-value{font-size:46px}
+.floating-wa{min-width:52px;min-height:52px;font-size:11px}
+}
+#developer .az-panel{padding:clamp(22px,4vw,42px);border-radius:24px;background:linear-gradient(135deg,#061a3a,#124fb4);color:#fff;box-shadow:0 18px 45px #061a3a20}
+#developer h2{font-size:clamp(27px,4vw,42px);line-height:1.2;margin:10px 0 16px}
+#developer h3{font-size:19px;margin:26px 0 12px;color:#fff}
+#developer p{color:#e2eaff;max-width:850px}
+#developer .az-eyebrow{color:#ffd029;font-size:12px;letter-spacing:1px;font-weight:900}
+#developer .az-prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+#developer .az-price{padding:17px;border:1px solid #ffffff38;border-radius:14px;background:#ffffff0d}
+#developer .az-price span{display:block;font-size:13px;color:#e2eaff}
+#developer .az-price strong{display:block;font-size:27px;color:#ffd029}
+#developer .az-links{display:flex;flex-wrap:wrap;gap:10px}
+#developer .az-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 16px;background:#fff;color:#061a3a;border:1px solid #fff;border-radius:10px;font-weight:800;font-size:14px;overflow-wrap:anywhere;text-align:center}
+#developer .az-link:hover{background:#e2eaff}
+#developer .az-link:focus-visible{outline:3px solid #ffd029;outline-offset:4px}
+#developer .az-green{background:#087c3d;border-color:#5bce8f;color:#fff}
+#developer .az-gold{background:#ffd029;border-color:#ffd029;color:#061a3a}
+#developer .az-note{font-size:13px;margin-top:12px}
+#developer .az-divider{border:0;border-top:1px solid #ffffff38;margin:26px 0}
+.kuwait-closure-wrap{padding:34px 0;background:#fff7f7}
+.kuwait-closure-card{width:min(900px,92%);margin:auto;padding:30px;border:2px solid #c99a2e;border-radius:22px;background:#fff;text-align:center;box-shadow:0 16px 38px rgba(8,37,84,.13)}
+.kuwait-closure-card .closed-badge{display:inline-flex;align-items:center;justify-content:center;min-width:118px;height:42px;padding:0 18px;border-radius:999px;background:#c81919;color:#fff;font-weight:900;letter-spacing:1px}
+.kuwait-closure-card h2{margin:16px 0 14px;color:#061a3a;font-size:clamp(27px,5vw,44px);line-height:1.12}
+.kuwait-closure-card p{max-width:760px;margin:0 auto 13px;color:#263752;font-size:clamp(15px,2.5vw,19px)}
+.kuwait-closure-card .three-years{padding:12px 14px;border-radius:10px;background:#fff0f0;color:#ad1010;font-weight:900}
+.kuwait-closure-card .notice-name{margin-top:19px;color:#061a3a;font-weight:900;letter-spacing:2px}
+.closure-popup{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,14,34,.84);overflow:auto}
+.closure-popup.show{display:flex}
+.closure-popup-box{position:relative;width:min(650px,100%);max-height:92vh;overflow:auto;padding:42px 28px 32px;border:3px solid #c99a2e;border-radius:22px;background:#fff;text-align:center;box-shadow:0 24px 75px rgba(0,0,0,.38)}
+.closure-popup-box .close-popup{position:absolute;top:12px;right:12px;width:42px;height:42px;border:0;border-radius:50%;background:#c81919;color:#fff;font-size:25px;font-weight:900;cursor:pointer}
+.closure-popup-box .popup-status{display:inline-block;padding:8px 17px;border-radius:999px;background:#c81919;color:#fff;font-size:13px;font-weight:900;letter-spacing:1px}
+.closure-popup-box h2{margin:16px 0;color:#061a3a;font-size:clamp(28px,6vw,43px);line-height:1.08}
+.closure-popup-box p{margin:0 0 14px;color:#263752;font-size:clamp(15px,3vw,18px);line-height:1.6}
+.closure-popup-box .popup-highlight{padding:12px;border-radius:10px;background:#fff0f0;color:#ad1010;font-weight:900}
+.closure-popup-box .popup-name{margin-top:20px;color:#061a3a;font-weight:900;letter-spacing:2px}
+body.popup-open{overflow:hidden}
+.instagram-popup{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,14,34,.84)}
+.instagram-popup.show{display:flex}
+.instagram-popup-box{position:relative;width:min(480px,100%);padding:40px 28px 30px;border:3px solid #e1306c;border-radius:24px;background:#fff;text-align:center;box-shadow:0 24px 75px rgba(0,0,0,.38)}
+.instagram-popup-box h2{color:#061a3a;font-size:clamp(28px,6vw,40px);line-height:1.1;margin:14px 0 10px}.instagram-popup-box p{color:#42516b;margin-bottom:20px}.instagram-popup-box .close-instagram{position:absolute;top:12px;right:12px;width:40px;height:40px;border:0;border-radius:50%;background:#061a3a;color:#fff;font-size:24px;font-weight:900;cursor:pointer}.instagram-btn{background:#e1306c;color:#fff}
+@media(max-width:700px){
+#developer .az-prices{grid-template-columns:repeat(2,minmax(0,1fr))}
+#developer .az-link{flex:1 1 145px}
+}
+
+.best-offer{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:10px 17px;border:1px solid #ffb6df;border-radius:12px;background:linear-gradient(180deg,#ff80c8,#e90080 65%,#ad005d);color:white;font-size:13px;font-weight:900;text-shadow:0 1px 2px #850047;box-shadow:0 5px 0 #850047,0 8px 18px #f0008055;animation:bestOfferPulse 1.2s infinite alternate;}
+@keyframes bestOfferPulse{from{opacity:.65;transform:translateY(0)}to{opacity:1;transform:translateY(-2px);box-shadow:0 6px 0 #850047,0 8px 24px #ff3da8}}
+.header-actions{display:flex;align-items:center;gap:9px;flex-shrink:0}.voice-btn{border:1px solid #dfe6f2;border-radius:9px;background:#eef4ff;color:#061a3a;padding:8px;font-size:11px;font-weight:800;cursor:pointer;white-space:nowrap}
+@media(max-width:1100px){.navbar{gap:10px;flex-wrap:wrap;padding:9px 0}.header-actions{margin-left:auto}nav{gap:12px}}
+@media(max-width:480px){.brand{font-size:19px}.brand-logo{width:34px;height:34px}.header-actions{gap:6px}.best-offer{padding:8px 10px;font-size:11px}.voice-btn{padding:6px}.navbar{gap:7px}}
+@media(prefers-reduced-motion:reduce){.best-offer{animation:none}}
+</style>
+</head>
+
+<body>
+<audio id="azadVoice" autoplay preload="auto" src="https://videotourl.com/audio/1796491636534-809bd8cc-5f7d-414c-b3c5-4cd51d1f55d2.mp3"></audio>
+<div class='topbar'>
+<div class='container topbar-grid'>
+<div class='top-city'>
+<div><strong>🇮🇳 Delhi India</strong><div id='delhiWeather'>Loading weather...</div></div>
+<div id='delhiTime'>Loading...</div>
+</div>
+<div aria-label='Special links' class='top-offers'>
+<a class='top-offer-btn' href=' https://www.goldenteam.in/?hkg=TkNIVG11Tm5ad1NKajh5dUhiUlpMZz09' rel='noopener noreferrer' target='_blank'>Online Job</a>
+<a class='top-offer-btn work' href='https://workfromhome1job.blogspot.com/' target='_blank'>WORK FROM HOME</a>
+</div>
+</div>
+</div>
+
+<header>
+<div class='container navbar'>
+<a class='brand' href='#home'>
+<div class='brand-logo'>W</div>
+WEBSITE <span>WALE</span>
+</a>
+<nav id='nav'>
+<a href='#home'>Home</a>
+<a href='#prices'>Pricing</a>
+<a href='#businesses'>Businesses</a>
+<a href='#services'>Services</a>
+<a href='#locations'>Locations</a>
+<a href='#social'>Social</a>
+<a class='nav-cta' href='#websiteForm'>Get Website</a>
+</nav>
+<div class='header-actions'><a class='best-offer' href='#prices'>BEST OFFER</a><button class='voice-btn' id='voiceBtn' type='button'>Play Voice</button></div>
+<button class='menu-btn' id='menuBtn' type='button'>&#9776;</button>
+</div>
+</header>
+
+<section class='hero-slider' id='home'>
+<div class='slide active' style='background-image:url(&apos;https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Professional Website</div>
+<h1>Your Business Deserves a <span>Professional Website</span></h1>
+<p>India Website Only &#8377;999 | No advance payment.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=Hello%20Website%20Wale%2C%20mujhe%20website%20banwani%20hai.' target='_blank'>🇮🇳 India WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>India Website</div>
+<h1>Professional Website <span>Just &#8377;999</span></h1>
+<p>Modern India business website with WhatsApp, maps, services, enquiry and mobile responsive layout.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=Hello%20Website%20Wale%2C%20mujhe%20India%20me%20₹999%20website%20banwani%20hai.' target='_blank'>🇮🇳 India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=Hello%20Website%20Wale%2C%20mujhe%20Dubai%20UAE%20me%20300%20AED%20website%20banwani%20hai.' target='_blank'>🇰🇼 WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Restaurant Website</div>
+<h1>Grow Your <span>Restaurant Online</span></h1>
+<p>Menu, WhatsApp ordering, location, timings, gallery and customer enquiries.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Restaurant%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Restaurant%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Taxi Website</div>
+<h1>Get More <span>Taxi Bookings</span></h1>
+<p>Pickup, destination, date, time, service area and direct WhatsApp enquiry.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Taxi%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Taxi%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Online Store</div>
+<h1>Show Your <span>Products Online</span></h1>
+<p>Product catalogue, prices, offers, categories and WhatsApp ordering.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Online%20Store%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Online%20Store%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Beauty Website</div>
+<h1>Beauty Business <span>Online</span></h1>
+<p>Salon, beauty parlour, makeup and Mehndi artist appointment website.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Beauty%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Beauty%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Clinic Website</div>
+<h1>Clinic &amp; Healthcare <span>Website</span></h1>
+<p>Appointments, doctor details, services, timing, pricing and contact.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Clinic%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Clinic%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Packers &amp; Movers</div>
+<h1>Moving Business <span>Website</span></h1>
+<p>Quote form, pickup, destination, moving date, services and WhatsApp booking.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Packers%20Movers%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Packers%20Movers%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Education Website</div>
+<h1>Teach More Students <span>Online</span></h1>
+<p>Tuition, coaching, courses, admission enquiry and teacher profile website.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Tuition%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Tuition%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slide' style='background-image:url(&apos;https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&amp;fit=crop&amp;w=1900&amp;q=90&apos;)'>
+<div class='container slide-content'><div class='hero-copy'>
+<div class='hero-label'>Real Estate Website</div>
+<h1>Sell Properties With a <span>Professional Website</span></h1>
+<p>Property listings, images, prices, locations and customer enquiries.</p>
+<div class='hero-buttons'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20need%20Real%20Estate%20Website' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20need%20Real%20Estate%20Website' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div></div>
+</div>
+
+<div class='slider-dots' id='sliderDots'></div>
+</section>
+
+<section id='prices'>
+<div class='container'>
+<div class='section-title'>
+<span>Affordable Pricing</span>
+<h2>Website Price</h2>
+<p>India mein website sirf &#8377;999. Website pehle dekhiye, phir payment kijiye.</p>
+</div>
+<div class='price-grid'>
+<div class='price-card kuwait'>
+<div class='country-flag'>🇰🇼</div>
+<h3>Kuwait Website</h3>
+<div class='price-value'>25 KD</div>
+<p>Professional business website in Kuwait.</p>
+<div class='no-advance'>NO ADVANCE PAYMENT</div>
+</div>
+<div class='price-card dubai'>
+<div class='country-flag'>🇦🇪</div>
+<h3>Dubai / UAE Website</h3>
+<div class='price-value'>300 AED</div>
+<p>Professional business website in Dubai &amp; UAE.</p>
+<div class='no-advance'>NO ADVANCE PAYMENT</div>
+</div>
+<div class='price-card'>
+<div class='country-flag'>🇮🇳</div>
+<h3>India Website</h3>
+<div class='price-value'>&#8377;999</div>
+<p>Professional small-business website in India.</p>
+<div class='no-advance'>NO ADVANCE PAYMENT</div>
+</div>
+</div>
+<div class='dual-wa center-wa'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=Hello%20Website Wale%2C%20I%20want%20a%20website.' target='_blank'>🇮🇳 India WhatsApp</a>
+<a class='btn btn-yellow' href='https://g.page/r/CVw_BoHyKfpMEBM/review' rel='noopener noreferrer' target='_blank'>Google Review</a>
+</div>
+</div>
+</section>
+
+<section>
+<div class='container'>
+<div class='section-title'>
+<span>Website Features</span>
+<h2>Website Me Kya Milega?</h2>
+<p>Modern business website with useful features.</p>
+</div>
+<div class='feature-grid'>
+<div class='feature-card'>
+<div class='feature-icon'>📱</div>
+<h3>Mobile Friendly</h3>
+<p>Responsive on mobile, tablet and desktop.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>&#9889;</div>
+<h3>Fast Loading</h3>
+<p>Optimized and lightweight website layout.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>💬</div>
+<h3>WhatsApp Integration</h3>
+<p>Customers can contact or order directly.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>📍</div>
+<h3>Google Map</h3>
+<p>Show your business location clearly.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>📝</div>
+<h3>Booking Form</h3>
+<p>Appointment, booking and customer enquiry forms.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>🛒</div>
+<h3>Products</h3>
+<p>Show products, services, prices and offers.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>🔎</div>
+<h3>SEO Friendly</h3>
+<p>Basic SEO-friendly website structure.</p>
+</div>
+<div class='feature-card'>
+<div class='feature-icon'>📸</div>
+<h3>HD Images</h3>
+<p>Clear images, galleries and sliders.</p>
+</div>
+</div>
+<div class='dual-wa center-wa'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20want%20these%20website%20features.' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20want%20these%20website%20features.' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section class='businesses' id='businesses'>
+<div class='container'>
+<div class='section-title'>
+<span style='color:#ffd029;'>All Business Categories</span>
+<h2>Kin Businesses Ke Liye Website Banate Hain?</h2>
+<p>Agar category nahi mile to Other Business select karein.</p>
+</div>
+<div class='business-grid'>
+<div class='biz'>🍔 Restaurant</div>
+<div class='biz'>&#9749; Cafe</div>
+<div class='biz'>🥐 Bakery</div>
+<div class='biz'>🍱 Tiffin Service</div>
+<div class='biz'>🛒 Grocery Store</div>
+<div class='biz'>🎁 Gift Shop</div>
+<div class='biz'>🌹 Perfume Shop</div>
+<div class='biz'>👔 Clothing Store</div>
+<div class='biz'>👟 Footwear</div>
+<div class='biz'>💄 Cosmetics</div>
+<div class='biz'>💅 Beauty Parlour</div>
+<div class='biz'>🌿 Mehndi Artist</div>
+<div class='biz'>🩸 Hijama</div>
+<div class='biz'>🏥 Clinic</div>
+<div class='biz'>🦷 Dental Clinic</div>
+<div class='biz'>💊 Pharmacy</div>
+<div class='biz'>💪 Gym</div>
+<div class='biz'>🧘 Yoga Trainer</div>
+<div class='biz'>🚕 Taxi</div>
+<div class='biz'>🏍&#65039; Delivery</div>
+<div class='biz'>📦 Courier</div>
+<div class='biz'>🚚 Packers &amp; Movers</div>
+<div class='biz'>&#10052;&#65039; AC Repair</div>
+<div class='biz'>&#9889; Electrician</div>
+<div class='biz'>🚰 Plumber</div>
+<div class='biz'>🧹 Cleaning Service</div>
+<div class='biz'>🚗 Car Wash</div>
+<div class='biz'>🏠 Real Estate</div>
+<div class='biz'>🏗&#65039; Construction</div>
+<div class='biz'>🏛&#65039; Architect</div>
+<div class='biz'>👷 Manpower</div>
+<div class='biz'>&#9992;&#65039; Travel &amp; Tourism</div>
+<div class='biz'>🕋 Hajj &amp; Umrah</div>
+<div class='biz'>🎉 Event Management</div>
+<div class='biz'>💍 Wedding Planner</div>
+<div class='biz'>📸 Photography</div>
+<div class='biz'>📚 Tuition</div>
+<div class='biz'>&#9878;&#65039; Advocate</div>
+<div class='biz'>📈 Trader</div>
+<div class='biz'>💼 Freelancer</div>
+<div class='biz'>🏢 Company Website</div>
+<div class='biz'>🛍&#65039; Online Store</div>
+<div class='biz'>📋 Booking Website</div>
+<div class='biz'>📰 News Website</div>
+<div class='biz'>&#10133; Other Business</div>
+</div>
+
+<div class='dual-wa center-wa'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20want%20a%20business%20website.' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20want%20a%20business%20website.' target='_blank'>Kuwait WhatsApp</a>
+</div>
+
+<div class='form-box' id='websiteForm'>
+<h3>Get Your Website</h3>
+<p>India website enquiry ka message direct WhatsApp par jayega.</p>
+<div class='form-grid'>
+<div class='field'>
+<label for='name'>Name</label>
+<input id='name' placeholder='Your Name' type='text'/>
+</div>
+<div class='field'>
+<label for='mobile'>Mobile</label>
+<input id='mobile' placeholder='Your Mobile Number' type='tel'/>
+</div>
+<input id='country' type='hidden' value='India'/>
+<div class='field'>
+<label for='category'>Business Category</label>
+<select id='category'>
+<option value=''>Select Business</option>
+<option>Restaurant</option>
+<option>Cafe</option>
+<option>Bakery</option>
+<option>Grocery Store</option>
+<option>Gift Shop</option>
+<option>Perfume Shop</option>
+<option>Clothing Store</option>
+<option>Beauty Parlour</option>
+<option>Mehndi Artist</option>
+<option>Hijama</option>
+<option>Clinic</option>
+<option>Taxi</option>
+<option>Delivery</option>
+<option>Packers &amp; Movers</option>
+<option>Tuition</option>
+<option>Real Estate</option>
+<option>Trader Website</option>
+<option value='Other'>Other</option>
+</select>
+</div>
+<div class='field' id='otherWrap'>
+<label for='otherBusiness'>Other Business</label>
+<input id='otherBusiness' placeholder='Write Business Name' type='text'/>
+</div>
+<div class='field full'>
+<label for='requirement'>Requirement</label>
+<textarea id='requirement' placeholder='Tell us what you need...'></textarea>
+</div>
+</div>
+<div class='dual-wa' style='margin-top:15px;'>
+<button class='btn btn-india' onclick='sendForm(&apos;india&apos;)' type='button'>Send to India WhatsApp</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id='services'>
+<div class='container'>
+<div class='section-title'>
+<span>Popular Website Services</span>
+<h2>Business Specific Websites</h2>
+<p>Har service ke liye direct India WhatsApp enquiry available hai.</p>
+</div>
+
+<div class='services-grid'>
+<article class='service-card'>
+<img alt='Restaurant Website' src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1000&amp;q=90'/>
+<div class='service-body'>
+<h3>Restaurant Website</h3>
+<p>Restaurant, cafe, bakery and food businesses.</p>
+<ul class='service-list'>
+<li>Digital Menu</li><li>Price List</li><li>WhatsApp Order</li><li>Google Map</li><li>Booking Form</li>
+</ul>
+<div class='dual-wa'>
+<button class='btn btn-india' onclick='quickWA(&apos;india&apos;,&apos;Restaurant Website&apos;)' type='button'>India WhatsApp</button>
+<button class='btn btn-kuwait' onclick='quickWA(&apos;kuwait&apos;,&apos;Restaurant Website&apos;)' type='button'>Kuwait WhatsApp</button>
+</div>
+</div>
+</article>
+
+<article class='service-card'>
+<img alt='Taxi Website' src='https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=1000&amp;q=90'/>
+<div class='service-body'>
+<h3>Taxi Website</h3>
+<p>Taxi, chauffeur and airport transport service.</p>
+<ul class='service-list'>
+<li>Pickup Location</li><li>Drop Location</li><li>Date &amp; Time</li><li>WhatsApp Booking</li><li>Service Area</li>
+</ul>
+<div class='dual-wa'>
+<button class='btn btn-india' onclick='quickWA(&apos;india&apos;,&apos;Taxi Website&apos;)' type='button'>India WhatsApp</button>
+<button class='btn btn-kuwait' onclick='quickWA(&apos;kuwait&apos;,&apos;Taxi Website&apos;)' type='button'>Kuwait WhatsApp</button>
+</div>
+</div>
+</article>
+
+<article class='service-card'>
+<img alt='Online Store' src='https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&amp;fit=crop&amp;w=1000&amp;q=90'/>
+<div class='service-body'>
+<h3>Online Store Website</h3>
+<p>Perfume, gift, fashion, grocery and product stores.</p>
+<ul class='service-list'>
+<li>Product Catalogue</li><li>Prices</li><li>Categories</li><li>Offers</li><li>WhatsApp Order</li>
+</ul>
+<div class='dual-wa'>
+<button class='btn btn-india' onclick='quickWA(&apos;india&apos;,&apos;Online Store Website&apos;)' type='button'>India WhatsApp</button>
+<button class='btn btn-kuwait' onclick='quickWA(&apos;kuwait&apos;,&apos;Online Store Website&apos;)' type='button'>Kuwait WhatsApp</button>
+</div>
+</div>
+</article>
+
+<article class='service-card'>
+<img alt='Beauty Website' src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1000&amp;q=90'/>
+<div class='service-body'>
+<h3>Beauty / Salon Website</h3>
+<p>Beauty parlour, salon, makeup and Mehndi artist.</p>
+<ul class='service-list'>
+<li>Appointment Booking</li><li>Services &amp; Prices</li><li>Gallery</li><li>WhatsApp Contact</li><li>Customer Reviews</li>
+</ul>
+<div class='dual-wa'>
+<button class='btn btn-india' onclick='quickWA(&apos;india&apos;,&apos;Beauty Salon Website&apos;)' type='button'>India WhatsApp</button>
+<button class='btn btn-kuwait' onclick='quickWA(&apos;kuwait&apos;,&apos;Beauty Salon Website&apos;)' type='button'>Kuwait WhatsApp</button>
+</div>
+</div>
+</article>
+
+<article class='service-card'>
+<img alt='Clinic Website' src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&amp;fit=crop&amp;w=1000&amp;q=90'/>
+<div class='service-body'>
+<h3>Clinic / Hijama Website</h3>
+<p>Clinic, dental, Hijama and healthcare services.</p>
+<ul class='service-list'>
+<li>Appointment</li><li>Service Details</li><li>Price Packages</li><li>Location</li><li>WhatsApp Contact</li>
+</ul>
+<div class='dual-wa'>
+<button class='btn btn-india' onclick='quickWA(&apos;india&apos;,&apos;Clinic Hijama Website&apos;)' type='button'>India WhatsApp</button>
+<button class='btn btn-kuwait' onclick='quickWA(&apos;kuwait&apos;,&apos;Clinic Hijama Website&apos;)' type='button'>Kuwait WhatsApp</button>
+</div>
+</div>
+</article>
+
+<article class='service-card'>
+<img alt='Real Estate Website' src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&amp;fit=crop&amp;w=1000&amp;q=90'/>
+<div class='service-body'>
+<h3>Real Estate Website</h3>
+<p>Agents, brokers, builders and property businesses.</p>
+<ul class='service-list'>
+<li>Property Listings</li><li>Price &amp; Location</li><li>Property Gallery</li><li>Enquiry Form</li><li>WhatsApp Lead</li>
+</ul>
+<div class='dual-wa'>
+<button class='btn btn-india' onclick='quickWA(&apos;india&apos;,&apos;Real Estate Website&apos;)' type='button'>India WhatsApp</button>
+<button class='btn btn-kuwait' onclick='quickWA(&apos;kuwait&apos;,&apos;Real Estate Website&apos;)' type='button'>Kuwait WhatsApp</button>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id='locations'>
+<div class='container'>
+<div class='section-title'>
+<span>Locations</span>
+<h2>India Website Service</h2>
+<p>India ke businesses ke liye professional freelance website service.</p>
+</div>
+<div class='maps-grid'>
+<div class='map-box'>
+<h3>🇮🇳 Delhi, India</h3>
+<iframe loading='lazy' src='https://www.google.com/maps?q=Delhi%2C%20India&amp;output=embed'></iframe>
+</div>
+</div>
+<div class='dual-wa center-wa'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=I%20want%20a%20website.' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=I%20want%20a%20website.' target='_blank'>Kuwait WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section class='social' id='social'>
+<div class='container'>
+<div class='section-title'>
+<span>Connect With Us</span>
+<h2>Social Media</h2>
+<p>Follow WEBSITE WALE aur Azad Zee ko Instagram par connect karein.</p>
+</div>
+<div class='social-row'>
+<a class='social-link' href='https://www.instagram.com/_azadzee/' target='_blank'>📸 Instagram @_azadzee</a>
+<a class='social-link' href='https://facebook.com/' target='_blank'>📘 Facebook</a>
+<a class='social-link' href='https://youtube.com/' target='_blank'>&#9654; YouTube</a>
+<a class='social-link' href='https://linkedin.com/' target='_blank'>💼 LinkedIn</a>
+<a class='social-link' href='https://x.com/' target='_blank'>𝕏 Twitter / X</a>
+<a class='social-link' href='https://www.websitewale.online/' target='_blank'>🌐 Websitewale.online</a>
+</div>
+<div class='dual-wa center-wa'>
+<a class='btn btn-india' href='https://wa.me/919457103214?text=Hello%20Website%20Wale' target='_blank'>India WhatsApp</a>
+<a class='btn btn-kuwait' href='https://wa.me/96565014451?text=Hello%20Website%20Wale' target='_blank'>Kuwait WhatsApp</a>
+<a class='btn btn-yellow' href='https://g.page/r/CVw_BoHyKfpMEBM/review' rel='noopener noreferrer' target='_blank'>Google Review</a>
+</div>
+</div>
+</section>
+
+<section aria-labelledby='developerTitle' class='developer' id='developer'>
+<div class='container'>
+<div class='az-panel'>
+<div class='az-eyebrow'>FREELANCE WEBSITE DEVELOPER</div>
+<h2 id='developerTitle'>Website Developer &#8212; Azad Zee</h2>
+<p>Business websites, online catalogues, portfolios, WhatsApp enquiry forms and maps. Mobile-friendly design for businesses across India.</p>
+
+<div class='az-prices'>
+<div class='az-price'><span>India Website</span><strong>&#8377;999</strong></div>
+</div>
+
+<p><strong>No Advance Payment &#8212; Website Pehle Dekho, Payment Baad Mein.</strong></p>
+<h3>Contact, Demo &amp; Reviews</h3>
+<div class='az-links'>
+<a class='az-link az-green' href='https://wa.me/919457103214' rel='noopener noreferrer' target='_blank'>India WhatsApp +91 9457103214</a>
+<a class='az-link' href='https://www.instagram.com/_azadzee/' rel='noopener noreferrer' target='_blank'>Instagram @_azadzee</a>
+<a class='az-link' href='https://www.azadzee.online/' rel='noopener noreferrer' target='_blank'>Developer Website &#8212; Azad Zee</a>
+<a class='az-link' href='https://www.websitewale.online/' rel='noopener noreferrer' target='_blank'>Websitewale.online</a>
+<a class='az-link az-gold' href='https://www.demodekho.online/' rel='noopener noreferrer' target='_blank'>DEMO</a>
+<a class='az-link' href='https://files.appsgeyser.com/Website%20Wale_20149599.aab' rel='noopener noreferrer' target='_blank'>FREE</a>
+<a class='az-link' href='https://wa.me/919457103214?text=Hello%20Azad%20Zee%2C%20I%20want%20a%20free%20website.' rel='noopener noreferrer' target='_blank'>FREE WEBSITE</a>
+<a class='az-link az-gold' href='https://g.page/r/CVw_BoHyKfpMEBM/review' rel='noopener noreferrer' target='_blank'>Google Review</a>
+<a class='az-link az-gold' href='https://golomolo2025.blogspot.com/' rel='noopener noreferrer' target='_blank'>Tumahre Jane K Baad</a>
+<a class='az-link' href='https://jamia-nagar.github.io/golo-molo' rel='noopener noreferrer' style='background:#b00020;border-color:#ff506b;color:#fff' target='_blank'>GOLO MOLO</a>
+</div>
+<p class='az-note'>Jab bhi meri is website par aao, iske har ek kone ko dil se mehsoos karna, kyunki maine ise alfaazon se nahi, tumhare ehsaas se sajaya hai&#8230; kya pata, mujhe Dhundte-Dhundte kisi mod par tumhein khud se hi tumhari mulaqat ho jaaye..</p>
+
+<hr class='az-divider'/>
+<h3>Azad Zee Digital Network</h3>
+<div class='az-links'>
+<a class='az-link' href='https://azadzeee.github.io/acting-classes/' rel='noopener noreferrer' target='_blank'>Chandpur</a>
+  <a class='az-link' href='https://www.azadzee.online/' rel='noopener noreferrer' target='_blank'>Home</a>
+<a class='az-link' href='https://azadzeeblogs.blogspot.com/' rel='noopener noreferrer' target='_blank'>Poetry</a>
+<a class='az-link' href='https://azadzeelove.blogspot.com/' rel='noopener noreferrer' target='_blank'>Kahani</a>
+<a class='az-link' href='https://azadzeee.github.io/azadzee/' rel='noopener noreferrer' target='_blank'>AZAD ZEE 4 U</a>
+<a class='az-link' href='https://azadzeee.github.io/acting-classes/=' rel='noopener noreferrer' target='_blank'>Azad Zee Love</a>
+<a class='az-link' href='https://azadzeeblogs.blogspot.com/' rel='noopener noreferrer' target='_blank'>Azad Zee Thoughts</a>
+<a class='az-link' href='https://azadzeelove.blogspot.com/' rel='noopener noreferrer' target='_blank'>Azad Zee Secret</a>
+<a class='az-link' href='https://azadzeeetics.blogspot.com/' rel='noopener noreferrer' target='_blank'>Journalism Tips</a>
+<a class='az-link' href='https://azadzeeclasses.blogspot.com/' rel='noopener noreferrer' target='_blank'>Azad Zee Class</a>
+<a class='az-link' href='https://www.azadzeenews.online/' rel='noopener noreferrer' target='_blank'>Azad Zee News</a>
+<a class='az-link' href='https://okhlanews1live.blogspot.com/' rel='noopener noreferrer' target='_blank'>Okhla News Live</a>
+<a class='az-link' href='https://jamianewslive.blogspot.com/' rel='noopener noreferrer' target='_blank'>Jamia News Live</a>
+<a class='az-link' href='https://jamianagar11025.blogspot.com/' rel='noopener noreferrer' target='_blank'>Jamia Nagar Community Hub</a>
+<a class='az-link' href='https://azadzee1camera.blogspot.com/' rel='noopener noreferrer' target='_blank'>Azad Zee Camera</a>
+<a class='az-link' href='https://upsc-ssc-gk-cds-exam-notes-by-azadzee.blogspot.com/' rel='noopener noreferrer' target='_blank'>UPSC / SSC / GK / CDS Exam Notes</a>
+<a class='az-link' href='https://sites.google.com/view/azadcyberworld/home' rel='noopener noreferrer' target='_blank'>Azad Cyber World</a>
+  <a class='az-link' href='https://azadzee1acting.blogspot.com/' rel='noopener noreferrer' target='_blank'>Azad Acting Class</a>
+  <a class='az-link' href='https://demohub1q.blogspot.com/' rel='noopener noreferrer' target='_blank'>Live Demo</a>
+  <a class='az-link' href='https://kesariyabihar1.blogspot.com/' rel='noopener noreferrer' target='_blank'>Kesariya</a>
+  <a class='az-link' href='https://azadzeee.github.io/azadzee/' rel='noopener noreferrer' target='_blank'>Love Hi To Hai</a>
+  <a class='az-link' href='https://workfromhome1job.blogspot.com/' rel='noopener noreferrer' target='_blank'>Work From Home</a>
+  <a class='az-link' href='https://website999delhi.blogspot.com/' rel='noopener noreferrer' target='_blank'>Azad Zee Voice</a>
+  <a class='az-link' href='https://AZADZEE.ONLINE/' rel='noopener noreferrer' target='_blank'>Miss You</a>
+  <a class='az-link' href='https://website999delhi.blogspot.com/' rel='noopener noreferrer' target='_blank'>Golo Molo</a>
+  <a class='az-link' href='https://bihar1live1news.blogspot.com/' rel='noopener noreferrer' target='_blank'>BIHAR LIVE</a>
+  <a class='az-link' href='https://chandpur1bijnor1live1news.blogspot.com/' rel='noopener noreferrer' target='_blank'>Chandpur Bijnor</a>
+  <a class='az-link' href='https://azadzee1delhi.blogspot.com/' rel='noopener noreferrer' target='_blank'>DELHI LIVE</a>
+  <a class='az-link' href='https://www.okhla.online/' rel='noopener noreferrer' target='_blank'>OKHLA LIVE</a>
+  <a class='az-link' href='https://azadzeee.github.io/acting-classes/' rel='noopener noreferrer' target='_blank'>Azad Zee Love</a>
+  <a class='az-link az-green' href='https://workfromhome1job.blogspot.com/' rel='noopener noreferrer' target='_blank'>WORK FROM HOME JOB</a>
+  <a class='az-link az-green' href='https://azadzeee.github.io/newstips/' rel='noopener noreferrer' target='_blank'>Tips For News Maker</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class='container'>
+&#169; WEBSITE WALE | India &#8377;999 | Website Developer Azad Zee | Instagram @_azadzee
+</div>
+</footer>
+
+<div class='floating-buttons'>
+<a class='floating-wa india' href='https://wa.me/919457103214?text=Hello%20Website%20Wale%2C%20mujhe%20website%20banwani%20hai.' target='_blank'>🇮🇳 WhatsApp</a>
+</div>
+<div aria-hidden='true' aria-labelledby='instagramPopupTitle' aria-modal='true' class='instagram-popup' id='instagramPopup' role='dialog'>
+<div class='instagram-popup-box'>
+<button aria-label='Close Instagram popup' class='close-instagram' id='closeInstagramPopup' type='button'>&#215;</button>
+<div class='popup-status' style='background:#e1306c'>FOLLOW ON INSTAGRAM</div>
+<h2 id='instagramPopupTitle'>@_azadzee</h2>
+<p>Latest website designs, offers aur updates ke liye mera Instagram channel follow karein.</p>
+<a class='btn instagram-btn' href='https://www.instagram.com/_azadzee/' rel='noopener noreferrer' target='_blank'>Open Instagram</a>
+</div>
+</div>
+
+
+
+<script type='text/javascript'>
+
+const INDIA_WA = '919457103214';
+const instagramPopup = document.getElementById('instagramPopup');
+const closeInstagramPopup = document.getElementById('closeInstagramPopup');
+
+function openInstagramPopup(){
+  instagramPopup.classList.add('show');
+  instagramPopup.setAttribute('aria-hidden','false');
+  document.body.classList.add('popup-open');
+  closeInstagramPopup.focus();
+}
+
+function closeInstagramNotice(){
+  instagramPopup.classList.remove('show');
+  instagramPopup.setAttribute('aria-hidden','true');
+  document.body.classList.remove('popup-open');
+}
+
+window.addEventListener('load',openInstagramPopup);
+closeInstagramPopup.addEventListener('click',closeInstagramNotice);
+instagramPopup.addEventListener('click',function(event){
+  if(event.target === instagramPopup){
+    closeInstagramNotice();
+  }
+});
+document.addEventListener('keydown',function(event){
+  if(event.key === 'Escape'){
+    closeInstagramNotice();
+  }
+});
+
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('open');
+});
+
+const slides = document.querySelectorAll('.slide');
+const dotsBox = document.getElementById('sliderDots');
+let currentSlide = 0;
+
+slides.forEach(function(slide,index){
+  const d = document.createElement('button');
+  d.className = 'dot' + (index === 0 ? ' active' : '');
+  d.addEventListener('click',function(){
+    showSlide(index);
+  });
+  dotsBox.appendChild(d);
+});
+
+function showSlide(index){
+  slides.forEach(function(s){
+    s.classList.remove('active');
+  });
+  document.querySelectorAll('.dot').forEach(function(d){
+    d.classList.remove('active');
+  });
+  currentSlide = index;
+  slides[currentSlide].classList.add('active');
+  document.querySelectorAll('.dot')[currentSlide].classList.add('active');
+}
+
+setInterval(function(){
+  currentSlide++;
+  if(currentSlide >= slides.length){
+    currentSlide = 0;
+  }
+  showSlide(currentSlide);
+},2200);
+
+const category = document.getElementById('category');
+const otherWrap = document.getElementById('otherWrap');
+
+category.addEventListener('change',function(){
+  if(this.value === 'Other'){
+    otherWrap.style.display = 'flex';
+  }else{
+    otherWrap.style.display = 'none';
+  }
+});
+
+function sendForm(destination){
+  const name = document.getElementById('name').value.trim();
+  const mobile = document.getElementById('mobile').value.trim();
+  const country = document.getElementById('country').value;
+  let categoryValue = document.getElementById('category').value;
+  const otherBusiness = document.getElementById('otherBusiness').value.trim();
+  const requirement = document.getElementById('requirement').value.trim();
+
+  if(!categoryValue){
+    alert('Please select business category.');
+    return;
+  }
+
+  if(categoryValue === 'Other'){
+    categoryValue = otherBusiness || 'Other Business';
+  }
+
+  let price = '';
+  if(country === 'India'){
+    price = '₹999';
+  }
+  const number = INDIA_WA;
+  const msg =
+    'Hello Website Wale,%0A%0A' +
+    '*Website Enquiry*%0A' +
+    'Name: ' + encodeURIComponent(name || 'Not Provided') + '%0A' +
+    'Mobile: ' + encodeURIComponent(mobile || 'Not Provided') + '%0A' +
+    'Country: ' + encodeURIComponent(country) + '%0A' +
+    'Website Price: ' + encodeURIComponent(price) + '%0A' +
+    'Business Category: ' + encodeURIComponent(categoryValue) + '%0A' +
+    'Requirement: ' + encodeURIComponent(requirement || 'Please discuss on WhatsApp') + '%0A%0A' +
+    'No Advance Payment - Website pehle dekhunga/dekhungi, phir payment.';
+
+  window.open('https://wa.me/' + number + '?text=' + msg,'_blank');
+}
+
+function quickWA(destination,service){
+  const number = INDIA_WA;
+  const msg =
+    'Hello Website Wale,%0A%0A' +
+    'Mujhe *' + encodeURIComponent(service) + '* banwani hai.%0A' +
+    'Please complete details send karein.%0A%0A' +
+    'No Advance Payment.';
+
+  window.open('https://wa.me/' + number + '?text=' + msg,'_blank');
+}
+
+function updateTime(){
+  const options = {
+    weekday:'short',
+    day:'2-digit',
+    month:'short',
+    hour:'2-digit',
+    minute:'2-digit',
+    second:'2-digit',
+    hour12:true
+  };
+
+  document.getElementById('delhiTime').textContent =
+    new Intl.DateTimeFormat('en-GB',{
+      ...options,
+      timeZone:'Asia/Kolkata'
+    }).format(new Date());
+}
+
+updateTime();
+setInterval(updateTime,1000);
+
+function weatherName(code){
+  const map = {
+    0:'Clear',
+    1:'Mostly Clear',
+    2:'Partly Cloudy',
+    3:'Cloudy',
+    45:'Fog',
+    48:'Fog',
+    51:'Drizzle',
+    53:'Drizzle',
+    55:'Drizzle',
+    61:'Rain',
+    63:'Rain',
+    65:'Heavy Rain',
+    80:'Showers',
+    95:'Thunderstorm'
+  };
+  return map[code] || 'Weather';
+}
+
+async function getWeather(lat,lon,id){
+  try{
+    const url =
+      'https://api.open-meteo.com/v1/forecast' +
+      '?latitude=' + lat +
+      '&longitude=' + lon +
+      '&current=temperature_2m,weather_code' +
+      '&timezone=auto';
+
+    const response = await fetch(url);
+    const data = await response.json();
+
+    if(data.current){
+      document.getElementById(id).textContent =
+        '🌡 ' +
+        Math.round(data.current.temperature_2m) +
+        '°C • ' +
+        weatherName(data.current.weather_code);
+    }
+  }catch(e){
+    document.getElementById(id).textContent = 'Weather unavailable';
+  }
+}
+
+getWeather(28.6139,77.2090,'delhiWeather');
+
+</script>
+
+<script>
+(()=>{
+ const audio=document.getElementById('azadVoice'), btn=document.getElementById('voiceBtn');
+ let pending=true;
+ function play(){audio.play().then(()=>{pending=false;}).catch(()=>{});}
+ audio.addEventListener('play',()=>{pending=false;btn.textContent='Pause Voice';});
+ audio.addEventListener('pause',()=>{btn.textContent='Play Voice';});
+ audio.addEventListener('ended',()=>{pending=false;btn.textContent='Play Voice';});
+ audio.addEventListener('error',()=>{btn.textContent='Retry Voice';});
+ btn.addEventListener('click',()=>{pending=false;if(audio.paused){play();}else{audio.pause();}});
+ function retry(e){if(pending && !btn.contains(e.target))play();}
+ document.addEventListener('click',retry);
+ document.addEventListener('keydown',retry);
+ play();
+})();
+</script>
+</body>
+</html>
